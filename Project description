@@ -1,0 +1,35 @@
+# 🚀 OmniFlow AI CRM — End-to-End Automated Business & Order Management System
+
+An intelligent, end-to-end automated Customer Relationship Management (CRM) and inventory platform built to streamline the entire customer lifecycle—from AI-powered automated calling and order capture to automated invoicing, WhatsApp notifications, and live QR-based delivery tracking.
+
+---
+
+## 📌 Problem Statement
+Small and mid-sized businesses often rely on manual phone calls, fragmented spreadsheets, and disconnected billing tools to manage orders. This leads to delayed follow-ups, order entry errors, billing bottlenecks, and poor visibility for customers waiting on deliveries.
+
+## 💡 Solution Overview
+**OmniFlow AI CRM** unifies voice automation, inventory billing, and real-time logistics tracking into a single automated pipeline:
+1. **Automated AI Calling & Lead Capture:** An AI voice agent places outbound follow-up calls and handles inbound inquiries, capturing customer details, product selections, and delivery addresses automatically.
+2. **Instant Order Creation & Pricing:** Captured order details sync directly with the CRM inventory engine to calculate pricing, apply taxes/discounts, and generate orders without manual data entry.
+3. **Automated Invoicing & Payment Receipts:** Generates digital GST/non-GST invoices immediately upon order confirmation and dispatches payment links and receipts via WhatsApp and Email.
+4. **WhatsApp Workflow Automation:** Sends automated order confirmations, payment reminders, dispatch alerts, and feedback requests through integrated WhatsApp messaging.
+5. **QR-Based Live Delivery Tracking:** Generates a unique tracking QR code and live web link for every order, allowing customers to track real-time dispatch and delivery status from any browser.
+
+---
+
+## ⚙️ End-to-End Automated Workflow
+
+```text
+[AI Voice Agent Call] 
+       │
+       ▼ (Captures Customer Info & Product Selection)
+[CRM Order & Inventory Engine] 
+       │
+       ▼ (Finalizes Pricing & Generates Invoice)
+[Automated WhatsApp & Email Dispatch] 
+       │
+       ▼ (Sends Invoice, Receipt & Tracking QR Link)
+[Live QR Delivery Tracking Portal] 
+       │
+       ▼ (Real-Time Status Updates until Delivery)
+[Order Completed & Customer Feedback]
